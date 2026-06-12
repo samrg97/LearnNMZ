@@ -1,0 +1,36 @@
+{
+    "debug":   0,
+    "data_properties": {
+        "data_length":  200000,
+        "dt":  0.001,
+        "num_timeseries":  10,
+        "time_unit":  "arb.",
+        "time_unit_conversion":  1,
+        "observables_parameters": {
+            "number_of_observables": 4,
+            "observables_names": ["1", "<X>", "<Y>", "<Z>"],
+            "observables_colors": ["y", "b", "b", "b"]
+        }
+    },
+    "folders": {
+        "parent_folder":   "experiments/gamma_05/",
+        "data_folder":   "data/Z_X_500/raw_data/IXYZ/"
+    },
+    "model_parameters": {
+        "num_training_timeseries": 9,
+        "num_given_data":  1,
+        "snapshot_sample_rate":   100,
+        "max_memory_kernel_length":  99,
+        "test_timeseries_horizon":  200000
+    },
+    "plot_hyperparameters": {
+        "figsize_width":  8,
+        "figsize_height":  6,
+        "labelsize":  25,
+        "fontsize":  25,
+        "plot_only_memory_kernel":   1,
+        "plot_rmse_fit":   0,
+        "plot_rmse_uncertainty":  0,
+        "plot_op_norm_fit":   0
+    }
+}

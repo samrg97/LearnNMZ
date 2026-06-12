@@ -1,0 +1,12 @@
+w_x: 0
+w_y: 0
+w_z: 1
+
+gamma_x: 0.1
+gamma_y: 0
+gamma_z: 0
+gamma_plus: 0
+gamma_minus: 0.1
+
+dt: 0.001
+total_num_time_steps: 20000

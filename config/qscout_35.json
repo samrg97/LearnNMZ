@@ -1,0 +1,36 @@
+{
+    "debug":   0,
+    "data_properties":  {
+        "data_length":  501,
+        "dt":  2.5,
+        "num_timeseries":  10,
+        "time_unit":  "us",
+        "time_unit_conversion":  7.95775,
+        "observables_parameters": {
+            "number_of_observables": 4,
+            "observables_names": ["1", "<X>", "<Y>", "<Z>"],
+            "observables_colors": ["y", "b", "b", "b"]
+        }
+    },    
+    "folders": {
+        "parent_folder":   "experiments/qscout_35/",
+        "data_folder":   "data/X_397/raw_data/IXYZ/",
+        "emulated_data_folder":   "data/X_397/raw_data/emulator/"
+    },
+    "model_parameters": {
+        "num_training_timeseries":  9,
+        "num_given_data":   1,
+        "snapshot_sample_rate":   1,
+        "max_memory_kernel_length":  39,
+        "test_timeseries_horizon":  200,
+        "use_emulated_test_data":  1
+    },
+    "plot_hyperparameters": {
+        "plot_only_memory_kernel":   0,
+        "plot_rmse_fit":  1,
+        "plot_rmse_uncertainty":  0,
+        "plot_op_norm_fit":  1,
+        "labelsize":  30,
+        "fontsize":  30
+    }
+}
